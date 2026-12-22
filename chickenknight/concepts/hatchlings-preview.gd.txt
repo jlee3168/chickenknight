@@ -1,0 +1,140 @@
+extends SceneTree
+var c:=Control.new()
+const B=preload("res://hatchlings.gd")
+const UI=preload("res://votive_ui.gd")
+const PENGUIN:=[
+ "......pppppp...........",
+"....ppplllpp...........",
+"...ppl....pp...........",
+"..pl.......p...........",
+"..p....................",
+"..p.....sshhhhss.......",
+".......shmssssssd......",
+"......shmsmssmssmd.....",
+"......sgdsssssssssd....",
+".....dsssgggggggggsd...",
+".....dgggddddddddddd...",
+"......dnnnnnnnnnnnn....",
+"......nnnwwwwwnnwwn....",
+"......nnwwwwwwwnwwn....",
+"......nnwww##wwnnww....",
+"......nnwww##wwnnddd...",
+"......nnwwwwwwwnnnd....",
+"......nnnwwwwwwwwwn....",
+".......nnnnwwwwwwn.....",
+"......cccmmnnnnnn......",
+".....cccmmmmcccccc.....",
+"....ccmmcccmmmmcccc....",
+".....msmmcccwwwwccc....",
+"....mmssmmcwwwwwwcm....",
+"....msssmccwwwwwwccm...",
+"....msssmccwwwwwwccm...",
+"...msssmcccwwwwwwccm...",
+"....ssmmcccwwwwwccm....",
+".....mmccccwwwwcccm....",
+"......mmccccccccmm.....",
+".......mmmmmmmmmm......",
+".......dd....dd........",
+".......dd....dd........",
+".......dd....dd........",
+".......dd....dd........",
+"......nddd...nddd......"]
+const DUCK:=[
+"......pp...............",
+".....plpp..............",
+"......pppp.............",
+"....ppplllp............",
+"...pplp...p............",
+"..ppp....sshhhhss......",
+"..p.....shmssssssd.....",
+".......shmssmssmsd.....",
+"......shmsmssmssssd....",
+"......sgdsssssssssd....",
+".....dsssgggggggggsd...",
+".....dgggddddddddddd...",
+"......ddbbbooooooob....",
+"......bbbyyyyyyyyyb....",
+"......bbybbbb##bbby....",
+"......bbyyyyy##yygoooo.",
+"......bbbyyyyyyyyooggoo",
+".......bbyyyyyyyybboob.",
+"........yyyyyyyyy......",
+"......ppplppppplp......",
+".....bbbbbyyyyyyy......",
+"...bbboooobyyyyyyy.....",
+"....bbooyoobyyyyyy.....",
+"....booyooobyyyyyyo....",
+".....boooobyyyyyyoo....",
+".....bbbbbyyyyyyoo.....",
+"......bobyyyyyyoo......",
+"......bboyyyyyyoo......",
+".......booyyyooo.......",
+".......boooooooo.......",
+".......oo....oo........",
+".......oo....oo........",
+".......oo....oo........",
+".......oo....oo........",
+".......oo....oo........",
+"......booo...booo......"]
+const SPEAR:=[
+"............................w....",
+"...........................wwww..",
+"........................wwccssww.",
+"ggbobobbbbbbbbbbbbbbgggwwwwwwwwww",
+"bboboboooooooooooooobbbddsssssdd.",
+"....................p....ss.d....",
+"...................pp...s........",
+"..................pl............."]
+const GUN:=[
+"...........g.......g....",
+"..........ddhhhhhhhhhhhd",
+"......ggggddmmmmmmmmmmmd",
+".dddddgssgdddddddddddddd",
+"dbbbbogddgssmmmmmmmmmmmd",
+"dooobbdggddddddddddddddd",
+"doobbd.g.g.bbbbbbbd.....",
+"dbbd...ggg..............",
+"ddd....................."]
+func stamp(rows:Array,x:int,y:int,scale:int,col:Color):
+ var tones={"p":col,"l":col.lightened(0.42),"n":Color("202438"),"w":Color("fff8db"),"b":Color("88442a"),"o":Color("ed8831"),"g":Color("ffcf59"),"#":Color("150e22"),"h":Color("e4eef9"),"m":Color("8896b3"),"s":Color("52607c"),"d":Color("323447"),"c":Color("b8c6d6"),"y":Color("ffeb90")}
+ if rows==PENGUIN:tones["m"]=Color("8997a9")
+ for j in rows.size():
+  for i in rows[j].length():
+   if rows[j][i]!=".":c.draw_rect(Rect2(x+i*scale,y+j*scale,scale,scale),tones[rows[j][i]])
+func draw():
+ c.draw_rect(Rect2(0,0,768,432),Color("0d1019"))
+ UI.label(c,Vector2(0,36),"H A T C H L I N G S",768,23,UI.PALE,true,true)
+ UI.rule(c,25,53,718)
+ for i in 3:
+  var x=20+i*247
+  var col=[Color("ff6552"),Color("4dd5ed"),Color("78c88c")][i]
+  UI.panel(c,Rect2(x,72,234,272),col.darkened(.35))
+  UI.label(c,Vector2(x,103),["Chick","Penguin","Duck"][i],234,23,col,true,true)
+  for j in 6:c.draw_rect(Rect2(x+68+j*3,252+j,100-j*6,12-j*2),Color("090a11"))
+  if i==0:c.draw_texture_rect(B.sheet(0,0),Rect2(x+69,112,96,144),false)
+  else:stamp(PENGUIN if i==1 else DUCK,x+69,112,4,col)
+  if i==0:
+   c.draw_set_transform(Vector2(x+80,298),-PI/2,Vector2(3,3))
+   B.weapon(c,0,1.0)
+   c.draw_set_transform(Vector2.ZERO)
+  elif i==1:stamp(SPEAR,x+51,280,4,col)
+  else:stamp(GUN,x+69,275,4,col)
+  UI.label(c,Vector2(x,332),["Dagger","Barbed harpoon","Twin-barrel shotgun"][i],234,15,UI.PALE,true)
+  if i==0:c.draw_texture_rect(B.sheet(0,0),Rect2(x+105,366,24,36),false)
+  else:
+   stamp(PENGUIN if i==1 else DUCK,x+86,366,1,col)
+   stamp(SPEAR if i==1 else GUN,x+99,384,1,col)
+   if i==2:stamp(["..g.g..","gggwggg","..g.g.."],x+123,385,1,col)
+   else:stamp(["...ww","ggwwww","...ww"],x+138,386,1,col)
+func _initialize():call_deferred("test")
+func test():
+ root.size=Vector2i(1536,864)
+ root.content_scale_size=Vector2i(768,432)
+ root.content_scale_mode=Window.CONTENT_SCALE_MODE_CANVAS_ITEMS
+ root.add_child(c)
+ c.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+ c.draw.connect(draw)
+ await process_frame
+ await RenderingServer.frame_post_draw
+ root.get_texture().get_image().save_png("/tmp/ckmoves-birds.png")
+ quit()

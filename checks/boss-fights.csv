@@ -1,0 +1,645 @@
+Series,Boss,Mode,Build,Seed,Outcome,Seconds,Boss HP left,Player HP left,Flasks left,Observed damage frames,Repeat frames under 1 third second,Peak observed damage,Total observed damage
+base,Crow Mage,Stage 1,Edge,3721,won,36.3,0,180,0,15,3,350,2490
+base,Crow Mage,Stage 1,Edge,3872,won,36.7,0,250,0,15,6,250,2370
+base,Crow Mage,Stage 1,Edge,4023,won,35.6,0,610,1,11,2,230,1690
+base,Crow Mage,Stage 1,Ice,3721,won,58.7,0,660,2,17,1,250,2180
+base,Crow Mage,Stage 1,Ice,3872,won,60.2,0,870,1,16,3,250,2300
+base,Crow Mage,Stage 1,Ice,4023,won,57.5,0,840,0,19,2,280,2800
+base,Crow Mage,Stage 5,Crit axes,3721,won,12.9,0,880,3,0,0,0,0
+base,Crow Mage,Stage 5,Crit axes,3872,won,9.6,0,880,3,0,0,0,0
+base,Crow Mage,Stage 5,Crit axes,4023,won,11.9,0,880,3,1,0,130,130
+base,Crow Mage,Stage 5,Eclipse caster,3721,won,15,0,1140,3,1,0,130,130
+base,Crow Mage,Stage 5,Eclipse caster,3872,won,16.1,0,1140,3,1,0,400,400
+base,Crow Mage,Stage 5,Eclipse caster,4023,won,15.4,0,1140,3,0,0,0,0
+base,Crow Mage,Stage 5,Eclipse tank,3721,won,65.7,0,1320,3,13,1,250,1750
+base,Crow Mage,Stage 5,Eclipse tank,3872,won,67.9,0,1320,3,13,2,250,2080
+base,Crow Mage,Stage 5,Eclipse tank,4023,won,69.9,0,1320,3,11,1,250,1580
+base,Crow Mage,Stage 5,Red Chalice,3721,won,15,0,930,2,3,0,420,700
+base,Crow Mage,Stage 5,Red Chalice,3872,won,14.9,0,930,3,1,0,140,140
+base,Crow Mage,Stage 5,Red Chalice,4023,won,15,0,930,3,0,0,0,0
+base,Gilded Magpie,Stage 1,Edge,3721,lost,67.7,2580,0,0,30,3,150,2690
+base,Gilded Magpie,Stage 1,Edge,3872,won,53.1,0,600,0,25,2,390,2380
+base,Gilded Magpie,Stage 1,Edge,4023,won,64.7,0,190,0,31,4,160,2780
+base,Gilded Magpie,Stage 1,Ice,3721,lost,104.3,2770,0,0,35,1,170,3400
+base,Gilded Magpie,Stage 1,Ice,3872,won,86.9,0,320,0,36,2,490,3690
+base,Gilded Magpie,Stage 1,Ice,4023,timeout,120,4330,370,0,39,0,170,3990
+base,Gilded Magpie,Stage 5,Crit axes,3721,won,13.2,0,860,3,7,1,270,1120
+base,Gilded Magpie,Stage 5,Crit axes,3872,won,10.2,0,760,3,5,1,200,810
+base,Gilded Magpie,Stage 5,Crit axes,4023,won,13.3,0,880,3,6,2,180,900
+base,Gilded Magpie,Stage 5,Eclipse caster,3721,won,17.4,0,1140,2,7,0,180,1030
+base,Gilded Magpie,Stage 5,Eclipse caster,3872,won,18.5,0,930,3,10,3,270,1660
+base,Gilded Magpie,Stage 5,Eclipse caster,4023,won,17.5,0,1140,3,6,1,270,990
+base,Gilded Magpie,Stage 5,Eclipse tank,3721,won,108.1,0,1320,3,35,2,330,4370
+base,Gilded Magpie,Stage 5,Eclipse tank,3872,won,105.5,0,1320,2,44,8,660,4690
+base,Gilded Magpie,Stage 5,Eclipse tank,4023,timeout,120,17160,1260,2,35,1,660,4990
+base,Gilded Magpie,Stage 5,Red Chalice,3721,won,18.1,0,570,2,6,1,250,1020
+base,Gilded Magpie,Stage 5,Red Chalice,3872,won,16.3,0,710,1,7,1,430,1430
+base,Gilded Magpie,Stage 5,Red Chalice,4023,won,15.6,0,930,2,5,2,280,940
+base,Crow Assassin,Stage 1,Edge,3721,lost,50.7,450,0,0,25,3,210,2840
+base,Crow Assassin,Stage 1,Edge,3872,lost,56.2,180,0,0,26,5,210,2980
+base,Crow Assassin,Stage 1,Edge,4023,lost,56.4,570,0,0,24,4,210,2910
+base,Crow Assassin,Stage 1,Ice,3721,won,98,0,190,0,39,3,220,5010
+base,Crow Assassin,Stage 1,Ice,3872,won,101.7,0,150,0,41,3,220,5170
+base,Crow Assassin,Stage 1,Ice,4023,lost,100.5,720,0,0,40,3,220,5080
+base,Crow Assassin,Stage 5,Crit axes,3721,won,20.4,0,780,2,9,0,360,1700
+base,Crow Assassin,Stage 5,Crit axes,3872,won,20.2,0,820,2,10,0,360,2060
+base,Crow Assassin,Stage 5,Crit axes,4023,won,19.7,0,810,2,8,0,360,1520
+base,Crow Assassin,Stage 5,Eclipse caster,3721,won,26.9,0,1130,1,13,2,360,2510
+base,Crow Assassin,Stage 5,Eclipse caster,3872,won,25.9,0,910,1,11,3,360,2110
+base,Crow Assassin,Stage 5,Eclipse caster,4023,won,22.6,0,840,2,9,0,360,1880
+base,Crow Assassin,Stage 5,Eclipse tank,3721,won,80,0,1320,3,23,3,220,3450
+base,Crow Assassin,Stage 5,Eclipse tank,3872,won,85.7,0,1320,3,31,5,250,4480
+base,Crow Assassin,Stage 5,Eclipse tank,4023,won,76.7,0,1320,3,22,2,250,3460
+base,Crow Assassin,Stage 5,Red Chalice,3721,lost,21.4,4520,0,0,12,1,420,2810
+base,Crow Assassin,Stage 5,Red Chalice,3872,won,22.4,0,460,0,10,1,420,2400
+base,Crow Assassin,Stage 5,Red Chalice,4023,won,23.6,0,670,0,11,0,370,2430
+base,Avian Knight,Stage 1,Edge,3721,won,64.5,0,840,1,19,1,150,1810
+base,Avian Knight,Stage 1,Edge,3872,won,60.8,0,690,1,20,3,150,1830
+base,Avian Knight,Stage 1,Edge,4023,won,66.8,0,1000,1,17,1,140,1600
+base,Avian Knight,Stage 1,Ice,3721,won,102.6,0,930,3,30,1,150,2790
+base,Avian Knight,Stage 1,Ice,3872,won,100.9,0,730,3,31,0,130,2820
+base,Avian Knight,Stage 1,Ice,4023,won,107.1,0,950,3,29,1,130,2650
+base,Avian Knight,Stage 5,Crit axes,3721,won,14.8,0,880,3,2,0,110,220
+base,Avian Knight,Stage 5,Crit axes,3872,won,15,0,880,3,2,0,110,220
+base,Avian Knight,Stage 5,Crit axes,4023,won,16.1,0,880,3,2,0,110,220
+base,Avian Knight,Stage 5,Eclipse caster,3721,won,26.8,0,1140,3,6,0,240,890
+base,Avian Knight,Stage 5,Eclipse caster,3872,won,26.6,0,1140,3,5,0,240,780
+base,Avian Knight,Stage 5,Eclipse caster,4023,won,26.8,0,1140,3,5,0,240,780
+base,Avian Knight,Stage 5,Eclipse tank,3721,won,102.2,0,1320,3,16,0,130,1480
+base,Avian Knight,Stage 5,Eclipse tank,3872,won,104.5,0,1320,3,23,3,150,2190
+base,Avian Knight,Stage 5,Eclipse tank,4023,won,97.4,0,1320,3,18,0,150,1830
+base,Avian Knight,Stage 5,Red Chalice,3721,won,25,0,620,3,7,0,250,1100
+base,Avian Knight,Stage 5,Red Chalice,3872,won,21.9,0,910,2,6,1,250,1020
+base,Avian Knight,Stage 5,Red Chalice,4023,won,21,0,880,2,5,1,250,870
+base,Sir Owlknight,Stage 1,Edge,3721,lost,24.3,2570,0,0,8,1,320,2450
+base,Sir Owlknight,Stage 1,Edge,3872,lost,24.2,2990,0,0,8,0,320,2470
+base,Sir Owlknight,Stage 1,Edge,4023,lost,24.3,2570,0,0,8,1,320,2450
+base,Sir Owlknight,Stage 1,Ice,3721,lost,32,4450,0,0,10,2,350,3220
+base,Sir Owlknight,Stage 1,Ice,3872,lost,29.5,4700,0,0,9,2,350,3100
+base,Sir Owlknight,Stage 1,Ice,4023,lost,34.9,3780,0,0,10,2,350,3380
+base,Sir Owlknight,Stage 5,Crit axes,3721,won,28.6,0,880,0,8,4,560,2290
+base,Sir Owlknight,Stage 5,Crit axes,3872,won,26.6,0,840,1,7,3,560,1730
+base,Sir Owlknight,Stage 5,Crit axes,4023,won,26.7,0,730,0,8,4,560,2290
+base,Sir Owlknight,Stage 5,Eclipse caster,3721,won,32.8,0,970,1,8,4,560,1950
+base,Sir Owlknight,Stage 5,Eclipse caster,3872,lost,31.7,1700,0,0,11,4,560,3620
+base,Sir Owlknight,Stage 5,Eclipse caster,4023,won,33.4,0,240,0,10,3,560,3410
+base,Sir Owlknight,Stage 5,Eclipse tank,3721,won,90.5,0,1320,2,31,9,350,9370
+base,Sir Owlknight,Stage 5,Eclipse tank,3872,won,90.5,0,1320,2,30,9,350,9030
+base,Sir Owlknight,Stage 5,Eclipse tank,4023,won,89.8,0,1320,1,37,10,350,11240
+base,Sir Owlknight,Stage 5,Red Chalice,3721,lost,27.3,1100,0,0,9,3,580,2490
+base,Sir Owlknight,Stage 5,Red Chalice,3872,lost,27.3,1040,0,0,9,3,580,2490
+base,Sir Owlknight,Stage 5,Red Chalice,4023,lost,30.6,440,0,0,9,4,600,2630
+base,Peregrine,Practice,Crit axes,3721,won,8.5,0,880,3,1,0,70,70
+base,Peregrine,Practice,Crit axes,3872,won,8.2,0,880,3,0,0,0,0
+base,Peregrine,Practice,Crit axes,4023,won,8.9,0,880,3,1,0,70,70
+base,Peregrine,Practice,Eclipse caster,3721,won,9.7,0,1140,3,4,0,170,380
+base,Peregrine,Practice,Eclipse caster,3872,won,9.4,0,1140,3,3,0,170,310
+base,Peregrine,Practice,Eclipse caster,4023,won,9.6,0,1140,3,3,0,170,310
+base,Peregrine,Practice,Eclipse tank,3721,won,74.9,0,1320,3,84,38,210,6710
+base,Peregrine,Practice,Eclipse tank,3872,won,68.8,0,1320,3,72,30,210,5780
+base,Peregrine,Practice,Eclipse tank,4023,won,69.2,0,1320,3,73,33,210,5590
+base,Peregrine,Practice,Red Chalice,3721,won,8.4,0,830,3,3,0,180,330
+base,Peregrine,Practice,Red Chalice,3872,won,9.3,0,810,3,3,0,180,330
+base,Peregrine,Practice,Red Chalice,4023,won,8.9,0,840,3,3,0,180,330
+base,Red Falcon Veyra,God Gauntlet,Chick,3721,lost,70.9,90,0,0,22,1,180,2180
+base,Red Falcon Veyra,God Gauntlet,Chick,3872,lost,62.6,60,0,0,21,3,180,2200
+base,Red Falcon Veyra,God Gauntlet,Chick,4023,lost,82.1,200,0,0,26,0,100,2200
+base,Aurelius,God Gauntlet,Chick,3721,won,33.5,0,60,0,16,0,260,2140
+base,Aurelius,God Gauntlet,Chick,3872,won,32.6,0,20,0,17,0,260,2180
+base,Aurelius,God Gauntlet,Chick,4023,won,30.1,0,20,0,16,1,260,2160
+base,Corvus,God Gauntlet,Chick,3721,lost,33.9,160,0,0,13,2,240,2200
+base,Corvus,God Gauntlet,Chick,3872,lost,31.9,460,0,0,13,3,240,2200
+base,Corvus,God Gauntlet,Chick,4023,lost,33.9,170,0,0,13,2,240,2200
+after,Crow Mage,Stage 1,Edge,3721,won,35.7,0,660,1,11,0,250,1610
+after,Crow Mage,Stage 1,Edge,3872,won,37.2,0,720,1,10,0,230,1510
+after,Crow Mage,Stage 1,Edge,4023,won,36.7,0,730,1,11,0,230,1590
+after,Crow Mage,Stage 1,Ice,3721,won,59.1,0,830,2,16,0,250,2020
+after,Crow Mage,Stage 1,Ice,3872,won,58.6,0,640,3,11,0,250,1650
+after,Crow Mage,Stage 1,Ice,4023,won,58.9,0,910,1,18,0,250,2350
+after,Crow Mage,Stage 5,Crit axes,3721,won,12.9,0,880,3,0,0,0,0
+after,Crow Mage,Stage 5,Crit axes,3872,won,9.6,0,880,3,0,0,0,0
+after,Crow Mage,Stage 5,Crit axes,4023,won,11.9,0,880,3,1,0,130,130
+after,Crow Mage,Stage 5,Eclipse caster,3721,won,15,0,1140,3,1,0,130,130
+after,Crow Mage,Stage 5,Eclipse caster,3872,won,16.1,0,1140,3,1,0,400,400
+after,Crow Mage,Stage 5,Eclipse caster,4023,won,15.4,0,1140,3,0,0,0,0
+after,Crow Mage,Stage 5,Eclipse tank,3721,won,66.3,0,1320,3,16,0,250,2160
+after,Crow Mage,Stage 5,Eclipse tank,3872,won,68.1,0,1320,3,11,0,250,1580
+after,Crow Mage,Stage 5,Eclipse tank,4023,won,72.3,0,1320,3,9,0,250,1250
+after,Crow Mage,Stage 5,Red Chalice,3721,won,15,0,930,2,3,0,420,700
+after,Crow Mage,Stage 5,Red Chalice,3872,won,14.9,0,930,3,1,0,140,140
+after,Crow Mage,Stage 5,Red Chalice,4023,won,15,0,930,3,0,0,0,0
+after,Gilded Magpie,Stage 1,Edge,3721,lost,70.8,190,0,0,32,0,150,2910
+after,Gilded Magpie,Stage 1,Edge,3872,won,53.1,0,690,0,23,0,390,2230
+after,Gilded Magpie,Stage 1,Edge,4023,won,62.7,0,410,0,28,0,160,2570
+after,Gilded Magpie,Stage 1,Ice,3721,lost,111,40,0,0,45,0,170,4250
+after,Gilded Magpie,Stage 1,Ice,3872,won,87.7,0,790,0,34,0,490,3550
+after,Gilded Magpie,Stage 1,Ice,4023,timeout,120,1610,780,1,40,0,170,3830
+after,Gilded Magpie,Stage 5,Crit axes,3721,won,13.1,0,880,3,6,0,270,990
+after,Gilded Magpie,Stage 5,Crit axes,3872,won,10.2,0,880,3,4,0,200,670
+after,Gilded Magpie,Stage 5,Crit axes,4023,won,11.1,0,720,3,4,0,180,630
+after,Gilded Magpie,Stage 5,Eclipse caster,3721,won,17.4,0,1140,2,7,0,180,1030
+after,Gilded Magpie,Stage 5,Eclipse caster,3872,won,15.9,0,980,3,7,0,270,1260
+after,Gilded Magpie,Stage 5,Eclipse caster,4023,won,16.1,0,1130,3,6,0,270,1100
+after,Gilded Magpie,Stage 5,Eclipse tank,3721,won,98.2,0,1320,3,31,0,200,3460
+after,Gilded Magpie,Stage 5,Eclipse tank,3872,won,92.8,0,1320,2,40,0,660,4320
+after,Gilded Magpie,Stage 5,Eclipse tank,4023,timeout,120,9350,1320,2,36,0,660,4530
+after,Gilded Magpie,Stage 5,Red Chalice,3721,won,18.2,0,720,2,5,0,250,880
+after,Gilded Magpie,Stage 5,Red Chalice,3872,won,16.3,0,850,1,6,0,430,1290
+after,Gilded Magpie,Stage 5,Red Chalice,4023,won,16.2,0,810,3,5,0,280,940
+after,Crow Assassin,Stage 1,Edge,3721,won,57.3,0,180,0,22,0,210,2640
+after,Crow Assassin,Stage 1,Edge,3872,won,61.5,0,270,0,23,0,210,2830
+after,Crow Assassin,Stage 1,Edge,4023,won,58.5,0,220,0,23,0,210,2760
+after,Crow Assassin,Stage 1,Ice,3721,won,105.5,0,470,0,39,0,220,5050
+after,Crow Assassin,Stage 1,Ice,3872,won,105.4,0,390,0,38,0,220,4790
+after,Crow Assassin,Stage 1,Ice,4023,won,104.3,0,310,0,40,0,220,5190
+after,Crow Assassin,Stage 5,Crit axes,3721,won,20,0,880,2,6,0,360,1140
+after,Crow Assassin,Stage 5,Crit axes,3872,won,19.6,0,810,2,9,0,360,1860
+after,Crow Assassin,Stage 5,Crit axes,4023,won,19.2,0,880,2,6,0,360,1140
+after,Crow Assassin,Stage 5,Eclipse caster,3721,won,27.4,0,870,1,13,0,360,2730
+after,Crow Assassin,Stage 5,Eclipse caster,3872,won,29.4,0,970,2,11,0,360,2200
+after,Crow Assassin,Stage 5,Eclipse caster,4023,won,27.3,0,940,1,12,0,360,2560
+after,Crow Assassin,Stage 5,Eclipse tank,3721,won,83.3,0,1320,3,22,0,220,3200
+after,Crow Assassin,Stage 5,Eclipse tank,3872,won,77.2,0,1320,3,18,0,250,2820
+after,Crow Assassin,Stage 5,Eclipse tank,4023,won,77.4,0,1320,3,19,0,250,2780
+after,Crow Assassin,Stage 5,Red Chalice,3721,won,23.7,0,700,1,8,0,370,1780
+after,Crow Assassin,Stage 5,Red Chalice,3872,won,24.2,0,740,0,10,0,370,2190
+after,Crow Assassin,Stage 5,Red Chalice,4023,won,23.3,0,730,1,8,0,370,1780
+after,Avian Knight,Stage 1,Edge,3721,won,63.7,0,1000,1,17,0,150,1600
+after,Avian Knight,Stage 1,Edge,3872,won,61.6,0,1000,1,17,0,150,1480
+after,Avian Knight,Stage 1,Edge,4023,won,66.4,0,730,2,16,0,140,1470
+after,Avian Knight,Stage 1,Ice,3721,won,101,0,1000,3,26,0,130,2390
+after,Avian Knight,Stage 1,Ice,3872,won,100.9,0,730,3,31,0,130,2820
+after,Avian Knight,Stage 1,Ice,4023,won,107.1,0,1000,3,28,0,130,2570
+after,Avian Knight,Stage 5,Crit axes,3721,won,14.8,0,880,3,2,0,110,220
+after,Avian Knight,Stage 5,Crit axes,3872,won,15,0,880,3,2,0,110,220
+after,Avian Knight,Stage 5,Crit axes,4023,won,16.1,0,880,3,2,0,110,220
+after,Avian Knight,Stage 5,Eclipse caster,3721,won,26.8,0,1140,3,6,0,240,890
+after,Avian Knight,Stage 5,Eclipse caster,3872,won,26.6,0,1140,3,5,0,240,780
+after,Avian Knight,Stage 5,Eclipse caster,4023,won,26.8,0,1140,3,5,0,240,780
+after,Avian Knight,Stage 5,Eclipse tank,3721,won,102.2,0,1320,3,16,0,130,1480
+after,Avian Knight,Stage 5,Eclipse tank,3872,won,105.1,0,1320,3,22,0,150,1980
+after,Avian Knight,Stage 5,Eclipse tank,4023,won,97.4,0,1320,3,18,0,150,1830
+after,Avian Knight,Stage 5,Red Chalice,3721,won,25,0,620,3,7,0,250,1100
+after,Avian Knight,Stage 5,Red Chalice,3872,won,21.6,0,640,3,5,0,250,770
+after,Avian Knight,Stage 5,Red Chalice,4023,won,21,0,680,3,4,0,250,620
+after,Sir Owlknight,Stage 1,Edge,3721,lost,43.8,1450,0,0,12,0,250,2620
+after,Sir Owlknight,Stage 1,Edge,3872,won,49.7,0,60,0,12,0,250,2570
+after,Sir Owlknight,Stage 1,Edge,4023,lost,43,980,0,0,12,0,250,2580
+after,Sir Owlknight,Stage 1,Ice,3721,lost,62.9,920,0,0,17,0,280,4100
+after,Sir Owlknight,Stage 1,Ice,3872,won,65.1,0,40,0,16,0,280,3980
+after,Sir Owlknight,Stage 1,Ice,4023,lost,61.5,1000,0,0,17,0,280,3980
+after,Sir Owlknight,Stage 5,Crit axes,3721,won,28.1,0,880,2,3,0,450,1010
+after,Sir Owlknight,Stage 5,Crit axes,3872,won,25.4,0,870,2,3,0,450,1010
+after,Sir Owlknight,Stage 5,Crit axes,4023,won,27.3,0,710,2,4,0,450,1230
+after,Sir Owlknight,Stage 5,Eclipse caster,3721,won,31.2,0,820,2,4,0,450,1460
+after,Sir Owlknight,Stage 5,Eclipse caster,3872,won,31.8,0,830,2,4,0,450,1460
+after,Sir Owlknight,Stage 5,Eclipse caster,4023,won,32.1,0,1100,1,5,0,450,1680
+after,Sir Owlknight,Stage 5,Eclipse tank,3721,won,68.3,0,1320,3,14,0,280,3570
+after,Sir Owlknight,Stage 5,Eclipse tank,3872,won,70.8,0,1320,3,14,0,310,3600
+after,Sir Owlknight,Stage 5,Eclipse tank,4023,won,69.9,0,1320,3,13,0,280,3210
+after,Sir Owlknight,Stage 5,Red Chalice,3721,won,31.6,0,590,1,4,0,520,1570
+after,Sir Owlknight,Stage 5,Red Chalice,3872,won,33,0,760,0,5,0,470,1990
+after,Sir Owlknight,Stage 5,Red Chalice,4023,won,30.9,0,900,1,3,0,470,1220
+after,Peregrine,Practice,Crit axes,3721,won,8.1,0,880,3,1,0,70,70
+after,Peregrine,Practice,Crit axes,3872,won,7.7,0,880,3,0,0,0,0
+after,Peregrine,Practice,Crit axes,4023,won,8.5,0,880,3,1,0,70,70
+after,Peregrine,Practice,Eclipse caster,3721,won,9.2,0,1140,3,4,0,170,380
+after,Peregrine,Practice,Eclipse caster,3872,won,9,0,1140,3,3,0,170,310
+after,Peregrine,Practice,Eclipse caster,4023,won,9.2,0,1140,3,3,0,170,310
+after,Peregrine,Practice,Eclipse tank,3721,won,75.7,0,1320,3,64,0,210,5250
+after,Peregrine,Practice,Eclipse tank,3872,won,62.1,0,1320,3,44,0,210,3520
+after,Peregrine,Practice,Eclipse tank,4023,won,68.3,0,1320,3,54,0,210,4350
+after,Peregrine,Practice,Red Chalice,3721,won,8,0,830,3,3,0,180,330
+after,Peregrine,Practice,Red Chalice,3872,won,8.9,0,810,3,3,0,180,330
+after,Peregrine,Practice,Red Chalice,4023,won,8.5,0,840,3,3,0,180,330
+after,Red Falcon Veyra,God Gauntlet,Chick,3721,lost,63.7,60,0,0,20,0,180,2160
+after,Red Falcon Veyra,God Gauntlet,Chick,3872,won,64,0,60,0,20,0,340,2120
+after,Red Falcon Veyra,God Gauntlet,Chick,4023,won,80.5,0,160,0,17,0,340,2020
+after,Aurelius,God Gauntlet,Chick,3721,won,33.5,0,60,0,16,0,260,2140
+after,Aurelius,God Gauntlet,Chick,3872,won,32.6,0,20,0,17,0,260,2180
+after,Aurelius,God Gauntlet,Chick,4023,won,30.4,0,460,0,14,0,260,1740
+after,Corvus,God Gauntlet,Chick,3721,lost,34.7,130,0,0,15,0,240,2180
+after,Corvus,God Gauntlet,Chick,3872,won,35.1,0,100,0,14,0,240,2080
+after,Corvus,God Gauntlet,Chick,4023,won,35.1,0,200,0,13,0,240,1980
+practice,Crow Mage,Stage 1,Edge,3721,won,32.1,0,910,1,7,0,260,1190
+practice,Crow Mage,Stage 1,Edge,3872,won,29.4,0,640,2,5,0,260,1040
+practice,Crow Mage,Stage 1,Edge,4023,won,30.4,0,860,1,6,0,250,1160
+practice,Crow Mage,Stage 1,Ice,3721,won,47.4,0,960,1,10,0,280,1850
+practice,Crow Mage,Stage 1,Ice,3872,won,45.8,0,1000,2,7,0,280,1290
+practice,Crow Mage,Stage 1,Ice,4023,won,48,0,470,0,15,0,280,3000
+practice,Crow Mage,Stage 5,Crit axes,3721,won,12.5,0,880,3,1,0,450,450
+practice,Crow Mage,Stage 5,Crit axes,3872,won,10.4,0,880,3,1,0,450,450
+practice,Crow Mage,Stage 5,Crit axes,4023,won,11.8,0,880,3,0,0,0,0
+practice,Crow Mage,Stage 5,Eclipse caster,3721,won,14,0,1140,3,0,0,0,0
+practice,Crow Mage,Stage 5,Eclipse caster,3872,won,14.4,0,1140,3,0,0,0,0
+practice,Crow Mage,Stage 5,Eclipse caster,4023,won,14.3,0,1140,3,0,0,0,0
+practice,Crow Mage,Stage 5,Eclipse tank,3721,won,60.5,0,1320,3,12,0,280,1410
+practice,Crow Mage,Stage 5,Eclipse tank,3872,won,55.4,0,1320,3,13,0,250,2060
+practice,Crow Mage,Stage 5,Eclipse tank,4023,won,58.8,0,1320,3,8,0,280,1580
+practice,Crow Mage,Stage 5,Red Chalice,3721,won,15.1,0,930,1,3,0,470,1030
+practice,Crow Mage,Stage 5,Red Chalice,3872,won,14.4,0,930,2,1,0,470,470
+practice,Crow Mage,Stage 5,Red Chalice,4023,won,14.5,0,930,3,0,0,0,0
+practice,Gilded Magpie,Stage 1,Edge,3721,lost,70.8,190,0,0,32,0,150,2910
+practice,Gilded Magpie,Stage 1,Edge,3872,won,53.1,0,690,0,23,0,390,2230
+practice,Gilded Magpie,Stage 1,Edge,4023,won,62.7,0,410,0,28,0,160,2570
+practice,Gilded Magpie,Stage 1,Ice,3721,lost,111,40,0,0,45,0,170,4250
+practice,Gilded Magpie,Stage 1,Ice,3872,won,87.7,0,790,0,34,0,490,3550
+practice,Gilded Magpie,Stage 1,Ice,4023,won,129.2,0,450,0,50,0,170,4850
+practice,Gilded Magpie,Stage 5,Crit axes,3721,won,13.1,0,880,3,6,0,270,990
+practice,Gilded Magpie,Stage 5,Crit axes,3872,won,10.2,0,880,3,4,0,200,670
+practice,Gilded Magpie,Stage 5,Crit axes,4023,won,11.1,0,720,3,4,0,180,630
+practice,Gilded Magpie,Stage 5,Eclipse caster,3721,won,17.4,0,1140,2,7,0,180,1030
+practice,Gilded Magpie,Stage 5,Eclipse caster,3872,won,15.9,0,980,3,7,0,270,1260
+practice,Gilded Magpie,Stage 5,Eclipse caster,4023,won,16.1,0,1130,3,6,0,270,1100
+practice,Gilded Magpie,Stage 5,Eclipse tank,3721,won,98.2,0,1320,3,31,0,200,3460
+practice,Gilded Magpie,Stage 5,Eclipse tank,3872,won,92.8,0,1320,2,40,0,660,4320
+practice,Gilded Magpie,Stage 5,Eclipse tank,4023,won,157.7,0,1320,2,60,0,660,7100
+practice,Gilded Magpie,Stage 5,Red Chalice,3721,won,18.2,0,720,2,5,0,250,880
+practice,Gilded Magpie,Stage 5,Red Chalice,3872,won,16.3,0,850,1,6,0,430,1290
+practice,Gilded Magpie,Stage 5,Red Chalice,4023,won,16.2,0,810,3,5,0,280,940
+practice,Crow Assassin,Stage 1,Edge,3721,won,57.3,0,180,0,22,0,210,2640
+practice,Crow Assassin,Stage 1,Edge,3872,won,61.5,0,270,0,23,0,210,2830
+practice,Crow Assassin,Stage 1,Edge,4023,won,58.5,0,220,0,23,0,210,2760
+practice,Crow Assassin,Stage 1,Ice,3721,won,105.5,0,470,0,39,0,220,5050
+practice,Crow Assassin,Stage 1,Ice,3872,won,105.4,0,390,0,38,0,220,4790
+practice,Crow Assassin,Stage 1,Ice,4023,won,104.3,0,310,0,40,0,220,5190
+practice,Crow Assassin,Stage 5,Crit axes,3721,won,20,0,880,2,6,0,360,1140
+practice,Crow Assassin,Stage 5,Crit axes,3872,won,19.6,0,810,2,9,0,360,1860
+practice,Crow Assassin,Stage 5,Crit axes,4023,won,19.2,0,880,2,6,0,360,1140
+practice,Crow Assassin,Stage 5,Eclipse caster,3721,won,27.4,0,870,1,13,0,360,2730
+practice,Crow Assassin,Stage 5,Eclipse caster,3872,won,29.4,0,970,2,11,0,360,2200
+practice,Crow Assassin,Stage 5,Eclipse caster,4023,won,27.3,0,940,1,12,0,360,2560
+practice,Crow Assassin,Stage 5,Eclipse tank,3721,won,83.3,0,1320,3,22,0,220,3200
+practice,Crow Assassin,Stage 5,Eclipse tank,3872,won,77.2,0,1320,3,18,0,250,2820
+practice,Crow Assassin,Stage 5,Eclipse tank,4023,won,77.4,0,1320,3,19,0,250,2780
+practice,Crow Assassin,Stage 5,Red Chalice,3721,won,23.7,0,700,1,8,0,370,1780
+practice,Crow Assassin,Stage 5,Red Chalice,3872,won,24.2,0,740,0,10,0,370,2190
+practice,Crow Assassin,Stage 5,Red Chalice,4023,won,23.3,0,730,1,8,0,370,1780
+practice,Avian Knight,Stage 1,Edge,3721,won,63.7,0,1000,1,17,0,150,1600
+practice,Avian Knight,Stage 1,Edge,3872,won,61.6,0,1000,1,17,0,150,1480
+practice,Avian Knight,Stage 1,Edge,4023,won,66.4,0,730,2,16,0,140,1470
+practice,Avian Knight,Stage 1,Ice,3721,won,101,0,1000,3,26,0,130,2390
+practice,Avian Knight,Stage 1,Ice,3872,won,100.9,0,730,3,31,0,130,2820
+practice,Avian Knight,Stage 1,Ice,4023,won,107.1,0,1000,3,28,0,130,2570
+practice,Avian Knight,Stage 5,Crit axes,3721,won,14.8,0,880,3,2,0,110,220
+practice,Avian Knight,Stage 5,Crit axes,3872,won,15,0,880,3,2,0,110,220
+practice,Avian Knight,Stage 5,Crit axes,4023,won,16.1,0,880,3,2,0,110,220
+practice,Avian Knight,Stage 5,Eclipse caster,3721,won,26.8,0,1140,3,6,0,240,890
+practice,Avian Knight,Stage 5,Eclipse caster,3872,won,26.6,0,1140,3,5,0,240,780
+practice,Avian Knight,Stage 5,Eclipse caster,4023,won,26.8,0,1140,3,5,0,240,780
+practice,Avian Knight,Stage 5,Eclipse tank,3721,won,102.2,0,1320,3,16,0,130,1480
+practice,Avian Knight,Stage 5,Eclipse tank,3872,won,105.1,0,1320,3,22,0,150,1980
+practice,Avian Knight,Stage 5,Eclipse tank,4023,won,97.4,0,1320,3,18,0,150,1830
+practice,Avian Knight,Stage 5,Red Chalice,3721,won,25,0,620,3,7,0,250,1100
+practice,Avian Knight,Stage 5,Red Chalice,3872,won,21.6,0,640,3,5,0,250,770
+practice,Avian Knight,Stage 5,Red Chalice,4023,won,21,0,680,3,4,0,250,620
+practice,Sir Owlknight,Stage 1,Edge,3721,won,52.2,0,640,1,7,0,250,1400
+practice,Sir Owlknight,Stage 1,Edge,3872,won,53.6,0,890,1,6,0,250,1320
+practice,Sir Owlknight,Stage 1,Edge,4023,won,51.7,0,820,0,8,0,250,1650
+practice,Sir Owlknight,Stage 1,Ice,3721,won,81.1,0,870,2,7,0,280,1650
+practice,Sir Owlknight,Stage 1,Ice,3872,won,83.1,0,880,1,12,0,280,2760
+practice,Sir Owlknight,Stage 1,Ice,4023,won,80.7,0,880,2,8,0,280,1930
+practice,Sir Owlknight,Stage 5,Crit axes,3721,won,29.3,0,680,1,5,0,450,1680
+practice,Sir Owlknight,Stage 5,Crit axes,3872,won,25.4,0,870,2,3,0,450,1010
+practice,Sir Owlknight,Stage 5,Crit axes,4023,won,25.4,0,500,3,3,0,450,1010
+practice,Sir Owlknight,Stage 5,Eclipse caster,3721,won,31.6,0,940,3,3,0,450,1010
+practice,Sir Owlknight,Stage 5,Eclipse caster,3872,won,32,0,820,2,4,0,450,1460
+practice,Sir Owlknight,Stage 5,Eclipse caster,4023,won,31.7,0,940,3,3,0,450,1010
+practice,Sir Owlknight,Stage 5,Eclipse tank,3721,won,74.2,0,1320,3,8,0,300,1890
+practice,Sir Owlknight,Stage 5,Eclipse tank,3872,won,78.6,0,1320,3,11,0,280,2700
+practice,Sir Owlknight,Stage 5,Eclipse tank,4023,won,76.9,0,1320,3,12,0,280,3020
+practice,Sir Owlknight,Stage 5,Red Chalice,3721,won,33.2,0,700,0,5,0,470,1990
+practice,Sir Owlknight,Stage 5,Red Chalice,3872,won,31.6,0,750,2,3,0,470,1050
+practice,Sir Owlknight,Stage 5,Red Chalice,4023,won,31.7,0,730,1,4,0,520,1570
+wide,Crow Mage,Stage 5,Storm Choir,3721,won,24.1,0,1000,0,5,0,520,1460
+wide,Crow Mage,Stage 5,Ash Covenant,3721,won,26.4,0,980,1,4,0,520,1300
+wide,Crow Mage,Stage 5,Carrion Court,3721,won,30.3,0,710,3,4,0,420,1120
+wide,Crow Mage,Stage 5,Rimebound,3721,won,28.6,0,1000,2,4,0,390,1040
+wide,Crow Mage,Stage 5,Gale Riders,3721,won,36.8,0,1000,0,6,0,470,1350
+wide,Crow Mage,Stage 5,Iron Roost,3721,won,103.6,0,1010,2,30,0,360,5880
+wide,Crow Mage,Stage 5,Red Chalice,3721,won,15.1,0,930,1,3,0,470,1030
+wide,Crow Mage,Stage 5,Night Watch,3721,won,19,0,1000,1,3,0,520,830
+wide,Crow Mage,Stage 5,Sun Guard,3721,won,100.4,0,1110,3,28,0,310,4350
+wide,Crow Mage,Stage 5,Eclipse caster,3721,won,14,0,1140,3,0,0,0,0
+wide,Crow Mage,Stage 5,Eclipse tank,3721,won,60.5,0,1320,3,12,0,280,1410
+wide,Crow Mage,Stage 5,Crit axes,3721,won,12.5,0,880,3,1,0,450,450
+wide,Crow Mage,Stage 5,Frost venom,3721,lost,56.3,190,0,0,20,0,390,4450
+wide,Crow Mage,Stage 5,XP skirmish,3721,lost,40.4,1400,0,0,9,0,470,2610
+wide,Crow Mage,Stage 5,Orbit swarm,3721,won,30.5,0,810,0,7,0,420,1930
+wide,Crow Mage,Stage 5,Mixed basics,3721,lost,58.5,1610,0,0,18,0,440,4040
+wide,Gilded Magpie,Stage 5,Storm Choir,3721,lost,36.8,6950,0,0,11,0,310,2380
+wide,Gilded Magpie,Stage 5,Ash Covenant,3721,won,51.9,0,1140,0,19,0,270,3430
+wide,Gilded Magpie,Stage 5,Carrion Court,3721,won,69.3,0,330,0,22,0,280,4170
+wide,Gilded Magpie,Stage 5,Rimebound,3721,won,44.2,0,630,2,15,0,260,2390
+wide,Gilded Magpie,Stage 5,Gale Riders,3721,won,67.7,0,280,0,16,0,310,3290
+wide,Gilded Magpie,Stage 5,Iron Roost,3721,won,190.3,0,1090,1,83,0,250,10860
+wide,Gilded Magpie,Stage 5,Red Chalice,3721,won,18.2,0,720,2,5,0,250,880
+wide,Gilded Magpie,Stage 5,Night Watch,3721,lost,37,7890,0,0,11,0,270,2350
+wide,Gilded Magpie,Stage 5,Sun Guard,3721,won,180.9,0,1320,3,66,0,210,6970
+wide,Gilded Magpie,Stage 5,Eclipse caster,3721,won,17.4,0,1140,2,7,0,180,1030
+wide,Gilded Magpie,Stage 5,Eclipse tank,3721,won,98.2,0,1320,3,31,0,200,3460
+wide,Gilded Magpie,Stage 5,Crit axes,3721,won,13.1,0,880,3,6,0,270,990
+wide,Gilded Magpie,Stage 5,Frost venom,3721,won,119.3,0,680,0,46,0,230,6260
+wide,Gilded Magpie,Stage 5,XP skirmish,3721,lost,39.4,15660,0,0,12,0,310,2500
+wide,Gilded Magpie,Stage 5,Orbit swarm,3721,lost,56.7,6060,0,0,21,0,300,3430
+wide,Gilded Magpie,Stage 5,Mixed basics,3721,lost,98.4,7350,0,0,27,0,260,4280
+wide,Crow Assassin,Stage 5,Storm Choir,3721,lost,38,5470,0,0,9,0,420,2330
+wide,Crow Assassin,Stage 5,Ash Covenant,3721,won,44.2,0,480,0,11,0,420,2850
+wide,Crow Assassin,Stage 5,Carrion Court,3721,lost,57,1640,0,0,18,0,370,4020
+wide,Crow Assassin,Stage 5,Rimebound,3721,won,54.2,0,440,0,21,0,350,4030
+wide,Crow Assassin,Stage 5,Gale Riders,3721,lost,51,2390,0,0,12,0,420,2690
+wide,Crow Assassin,Stage 5,Iron Roost,3721,timeout,210,690,1300,3,69,0,290,11740
+wide,Crow Assassin,Stage 5,Red Chalice,3721,won,23.7,0,700,1,8,0,370,1780
+wide,Crow Assassin,Stage 5,Night Watch,3721,lost,37.8,5130,0,0,8,0,420,2270
+wide,Crow Assassin,Stage 5,Sun Guard,3721,won,125.1,0,1320,3,29,0,240,4440
+wide,Crow Assassin,Stage 5,Eclipse caster,3721,won,27.4,0,870,1,13,0,360,2730
+wide,Crow Assassin,Stage 5,Eclipse tank,3721,won,83.3,0,1320,3,22,0,220,3200
+wide,Crow Assassin,Stage 5,Crit axes,3721,won,20,0,880,2,6,0,360,1140
+wide,Crow Assassin,Stage 5,Frost venom,3721,won,97.9,0,250,0,35,0,310,6340
+wide,Crow Assassin,Stage 5,XP skirmish,3721,lost,62.6,5410,0,0,9,0,420,2500
+wide,Crow Assassin,Stage 5,Orbit swarm,3721,lost,50,2070,0,0,16,0,340,3340
+wide,Crow Assassin,Stage 5,Mixed basics,3721,lost,122.1,5410,0,0,19,0,380,5350
+wide,Avian Knight,Stage 5,Storm Choir,3721,won,48.2,0,450,0,12,0,280,2060
+wide,Avian Knight,Stage 5,Ash Covenant,3721,won,58.3,0,390,0,14,0,280,2650
+wide,Avian Knight,Stage 5,Carrion Court,3721,won,61.7,0,810,2,16,0,250,2510
+wide,Avian Knight,Stage 5,Rimebound,3721,won,54.7,0,1000,3,13,0,200,1780
+wide,Avian Knight,Stage 5,Gale Riders,3721,won,78.9,0,590,0,16,0,280,2810
+wide,Avian Knight,Stage 5,Iron Roost,3721,won,149.1,0,1360,3,33,0,190,3860
+wide,Avian Knight,Stage 5,Red Chalice,3721,won,25,0,620,3,7,0,250,1100
+wide,Avian Knight,Stage 5,Night Watch,3721,won,47.8,0,310,0,12,0,280,2060
+wide,Avian Knight,Stage 5,Sun Guard,3721,won,162.7,0,1320,3,24,0,170,2610
+wide,Avian Knight,Stage 5,Eclipse caster,3721,won,26.8,0,1140,3,6,0,240,890
+wide,Avian Knight,Stage 5,Eclipse tank,3721,won,102.2,0,1320,3,16,0,130,1480
+wide,Avian Knight,Stage 5,Crit axes,3721,won,14.8,0,880,3,2,0,110,220
+wide,Avian Knight,Stage 5,Frost venom,3721,won,91.6,0,1080,3,25,0,210,3350
+wide,Avian Knight,Stage 5,XP skirmish,3721,lost,90.9,1790,0,0,18,0,190,3060
+wide,Avian Knight,Stage 5,Orbit swarm,3721,won,66.1,0,990,0,17,0,230,2670
+wide,Avian Knight,Stage 5,Mixed basics,3721,won,173.4,0,560,0,48,0,190,6660
+wide,Sir Owlknight,Stage 5,Storm Choir,3721,lost,39.6,1980,0,0,6,0,520,2330
+wide,Sir Owlknight,Stage 5,Ash Covenant,3721,won,48.1,0,680,0,8,0,520,3730
+wide,Sir Owlknight,Stage 5,Carrion Court,3721,won,53,0,650,0,7,0,470,2760
+wide,Sir Owlknight,Stage 5,Rimebound,3721,won,49,0,710,2,5,0,430,1990
+wide,Sir Owlknight,Stage 5,Gale Riders,3721,lost,50.1,2180,0,0,7,0,520,2830
+wide,Sir Owlknight,Stage 5,Iron Roost,3721,won,117.5,0,1360,3,11,0,360,3550
+wide,Sir Owlknight,Stage 5,Red Chalice,3721,won,31.8,0,720,0,5,0,470,1990
+wide,Sir Owlknight,Stage 5,Night Watch,3721,lost,23,5800,0,0,6,0,520,2360
+wide,Sir Owlknight,Stage 5,Sun Guard,3721,won,114.4,0,1320,3,18,0,340,4730
+wide,Sir Owlknight,Stage 5,Eclipse caster,3721,won,31.6,0,940,3,3,0,450,1010
+wide,Sir Owlknight,Stage 5,Eclipse tank,3721,won,73.9,0,1320,3,9,0,280,2280
+wide,Sir Owlknight,Stage 5,Crit axes,3721,won,29.3,0,680,1,5,0,450,1680
+wide,Sir Owlknight,Stage 5,Frost venom,3721,won,83.9,0,810,3,8,0,390,2630
+wide,Sir Owlknight,Stage 5,XP skirmish,3721,lost,63.2,2170,0,0,6,0,520,2490
+wide,Sir Owlknight,Stage 5,Orbit swarm,3721,won,53.6,0,80,0,8,0,420,2750
+wide,Sir Owlknight,Stage 5,Mixed basics,3721,lost,106.4,5180,0,0,10,0,430,3850
+iron,Crow Assassin,Stage 5,Iron Roost,3721,won,215.4,0,1190,3,77,0,290,12750
+wide-basic,Crow Mage,Stage 5,Storm Choir,3721,won,21.5,0,850,2,3,0,520,830
+wide-basic,Crow Mage,Stage 5,Ash Covenant,3721,won,28.9,0,150,0,6,0,520,2550
+wide-basic,Crow Mage,Stage 5,Carrion Court,3721,won,30.6,0,840,1,6,0,420,1970
+wide-basic,Crow Mage,Stage 5,Rimebound,3721,won,30.2,0,1000,3,2,0,390,520
+wide-basic,Crow Mage,Stage 5,Gale Riders,3721,won,43,0,560,0,5,0,520,2180
+wide-basic,Crow Mage,Stage 5,Iron Roost,3721,won,126.2,0,1360,1,44,0,360,9140
+wide-basic,Crow Mage,Stage 5,Red Chalice,3721,won,11.8,0,930,3,0,0,0,0
+wide-basic,Crow Mage,Stage 5,Night Watch,3721,won,23.9,0,970,1,2,0,470,940
+wide-basic,Crow Mage,Stage 5,Sun Guard,3721,won,99.5,0,1320,3,16,0,280,2810
+wide-basic,Crow Mage,Stage 5,Eclipse caster,3721,won,13.5,0,1140,3,0,0,0,0
+wide-basic,Crow Mage,Stage 5,Eclipse tank,3721,won,56.4,0,1320,3,10,0,250,1330
+wide-basic,Crow Mage,Stage 5,Crit axes,3721,won,8.6,0,880,3,0,0,0,0
+wide-basic,Crow Mage,Stage 5,Frost venom,3721,won,57.5,0,1080,1,15,0,350,2920
+wide-basic,Crow Mage,Stage 5,XP skirmish,3721,lost,52.8,1260,0,0,8,0,470,2600
+wide-basic,Crow Mage,Stage 5,Orbit swarm,3721,won,31.4,0,970,0,7,0,380,1720
+wide-basic,Crow Mage,Stage 5,Mixed basics,3721,lost,85.8,2500,0,0,19,0,430,4240
+wide-basic,Gilded Magpie,Stage 5,Storm Choir,3721,lost,22.3,9650,0,0,11,0,310,2390
+wide-basic,Gilded Magpie,Stage 5,Ash Covenant,3721,won,49.5,0,520,0,21,0,310,4040
+wide-basic,Gilded Magpie,Stage 5,Carrion Court,3721,won,67.9,0,460,0,23,0,270,3980
+wide-basic,Gilded Magpie,Stage 5,Rimebound,3721,won,50.5,0,770,1,18,0,220,2840
+wide-basic,Gilded Magpie,Stage 5,Gale Riders,3721,lost,36.6,13560,0,0,13,0,270,2570
+wide-basic,Gilded Magpie,Stage 5,Iron Roost,3721,won,186.3,0,1280,2,81,0,350,10330
+wide-basic,Gilded Magpie,Stage 5,Red Chalice,3721,won,16.2,0,900,1,8,0,230,1380
+wide-basic,Gilded Magpie,Stage 5,Night Watch,3721,lost,31.1,70,0,0,13,0,230,2420
+wide-basic,Gilded Magpie,Stage 5,Sun Guard,3721,won,185.4,0,1320,3,66,0,210,7390
+wide-basic,Gilded Magpie,Stage 5,Eclipse caster,3721,won,15,0,1120,3,4,0,220,690
+wide-basic,Gilded Magpie,Stage 5,Eclipse tank,3721,won,92.4,0,1320,3,44,0,200,4600
+wide-basic,Gilded Magpie,Stage 5,Crit axes,3721,won,7.3,0,880,3,2,0,270,400
+wide-basic,Gilded Magpie,Stage 5,Frost venom,3721,lost,106.5,770,0,0,44,0,230,5990
+wide-basic,Gilded Magpie,Stage 5,XP skirmish,3721,lost,35.8,15150,0,0,12,0,310,2480
+wide-basic,Gilded Magpie,Stage 5,Orbit swarm,3721,lost,46.3,7460,0,0,22,0,250,3410
+wide-basic,Gilded Magpie,Stage 5,Mixed basics,3721,lost,50.1,18210,0,0,20,0,260,3310
+wide-basic,Crow Assassin,Stage 5,Storm Choir,3721,lost,10.7,13090,0,0,8,0,420,2340
+wide-basic,Crow Assassin,Stage 5,Ash Covenant,3721,lost,32.5,4600,0,0,17,0,420,4310
+wide-basic,Crow Assassin,Stage 5,Carrion Court,3721,won,43.3,0,380,0,14,0,370,3530
+wide-basic,Crow Assassin,Stage 5,Rimebound,3721,won,56.9,0,320,0,21,0,350,4610
+wide-basic,Crow Assassin,Stage 5,Gale Riders,3721,lost,12.6,15280,0,0,8,0,420,2550
+wide-basic,Crow Assassin,Stage 5,Iron Roost,3721,won,195.6,0,1360,1,105,0,290,18630
+wide-basic,Crow Assassin,Stage 5,Red Chalice,3721,won,23.6,0,710,0,8,0,370,2090
+wide-basic,Crow Assassin,Stage 5,Night Watch,3721,lost,19.2,7560,0,0,8,0,420,2310
+wide-basic,Crow Assassin,Stage 5,Sun Guard,3721,won,184.4,0,1320,3,104,0,270,16040
+wide-basic,Crow Assassin,Stage 5,Eclipse caster,3721,won,29,0,920,2,12,0,360,2640
+wide-basic,Crow Assassin,Stage 5,Eclipse tank,3721,won,80.5,0,1320,3,40,0,250,5750
+wide-basic,Crow Assassin,Stage 5,Crit axes,3721,won,21,0,730,2,9,0,360,1750
+wide-basic,Crow Assassin,Stage 5,Frost venom,3721,lost,62.5,4860,0,0,28,0,350,6200
+wide-basic,Crow Assassin,Stage 5,XP skirmish,3721,lost,12.6,15060,0,0,8,0,420,2340
+wide-basic,Crow Assassin,Stage 5,Orbit swarm,3721,lost,26.4,8860,0,0,13,0,340,2970
+wide-basic,Crow Assassin,Stage 5,Mixed basics,3721,lost,31.9,14890,0,0,15,0,340,3730
+wide-basic,Avian Knight,Stage 5,Storm Choir,3721,lost,10.9,16440,0,0,8,0,440,2290
+wide-basic,Avian Knight,Stage 5,Ash Covenant,3721,lost,24.9,9600,0,0,17,0,530,4230
+wide-basic,Avian Knight,Stage 5,Carrion Court,3721,lost,23.1,11500,0,0,13,0,480,3150
+wide-basic,Avian Knight,Stage 5,Rimebound,3721,lost,26.6,11720,0,0,16,0,470,3740
+wide-basic,Avian Knight,Stage 5,Gale Riders,3721,lost,9.9,19720,0,0,8,0,460,2360
+wide-basic,Avian Knight,Stage 5,Iron Roost,3721,lost,150.9,2260,0,0,95,0,390,20320
+wide-basic,Avian Knight,Stage 5,Red Chalice,3721,won,15.9,0,170,0,10,0,400,2310
+wide-basic,Avian Knight,Stage 5,Night Watch,3721,lost,10.5,16340,0,0,9,0,440,2290
+wide-basic,Avian Knight,Stage 5,Sun Guard,3721,won,189.4,0,1320,3,130,0,330,23500
+wide-basic,Avian Knight,Stage 5,Eclipse caster,3721,won,26,0,100,0,17,0,480,3910
+wide-basic,Avian Knight,Stage 5,Eclipse tank,3721,won,87,0,1320,3,56,0,300,9140
+wide-basic,Avian Knight,Stage 5,Crit axes,3721,won,15.5,0,880,2,7,0,380,1510
+wide-basic,Avian Knight,Stage 5,Frost venom,3721,lost,40.1,14050,0,0,23,0,420,4950
+wide-basic,Avian Knight,Stage 5,XP skirmish,3721,lost,9.9,19790,0,0,8,0,440,2300
+wide-basic,Avian Knight,Stage 5,Orbit swarm,3721,lost,19.2,14850,0,0,13,0,430,2750
+wide-basic,Avian Knight,Stage 5,Mixed basics,3721,lost,24.3,18680,0,0,15,0,380,3390
+wide-basic,Sir Owlknight,Stage 5,Storm Choir,3721,lost,7.1,13950,0,0,5,0,520,2350
+wide-basic,Sir Owlknight,Stage 5,Ash Covenant,3721,lost,19.1,7390,0,0,9,0,520,4180
+wide-basic,Sir Owlknight,Stage 5,Carrion Court,3721,lost,16.9,9500,0,0,7,0,470,2970
+wide-basic,Sir Owlknight,Stage 5,Rimebound,3721,lost,14.7,11800,0,0,8,0,430,3370
+wide-basic,Sir Owlknight,Stage 5,Gale Riders,3721,lost,13.4,13180,0,0,6,0,520,2870
+wide-basic,Sir Owlknight,Stage 5,Iron Roost,3721,lost,85.3,4650,0,0,37,0,360,12920
+wide-basic,Sir Owlknight,Stage 5,Red Chalice,3721,lost,23.5,2090,0,0,6,0,480,2550
+wide-basic,Sir Owlknight,Stage 5,Night Watch,3721,lost,6.6,15390,0,0,5,0,520,2270
+wide-basic,Sir Owlknight,Stage 5,Sun Guard,3721,won,131.6,0,1210,0,62,0,340,18040
+wide-basic,Sir Owlknight,Stage 5,Eclipse caster,3721,won,33.2,0,220,0,9,0,450,3860
+wide-basic,Sir Owlknight,Stage 5,Eclipse tank,3721,won,76.5,0,1320,3,30,0,280,8100
+wide-basic,Sir Owlknight,Stage 5,Crit axes,3721,won,27.9,0,620,0,7,0,450,2730
+wide-basic,Sir Owlknight,Stage 5,Frost venom,3721,lost,22.7,11430,0,0,11,0,400,4240
+wide-basic,Sir Owlknight,Stage 5,XP skirmish,3721,lost,12,15720,0,0,5,0,520,2340
+wide-basic,Sir Owlknight,Stage 5,Orbit swarm,3721,lost,7,16150,0,0,6,0,420,2470
+wide-basic,Sir Owlknight,Stage 5,Mixed basics,3721,lost,17.1,17610,0,0,8,0,430,3130
+periodic,Crow Mage,Stage 1,Edge,3721,won,29.6,0,990,2,3,0,230,680
+periodic,Crow Mage,Stage 1,Edge,3872,won,30.4,0,770,2,4,0,230,910
+periodic,Crow Mage,Stage 1,Edge,4023,won,30.4,0,950,2,4,0,230,760
+periodic,Crow Mage,Stage 1,Ice,3721,won,51.7,0,860,2,10,0,250,1680
+periodic,Crow Mage,Stage 1,Ice,3872,won,52.3,0,740,2,9,0,280,1460
+periodic,Crow Mage,Stage 1,Ice,4023,won,53.9,0,710,1,13,0,280,2180
+periodic,Crow Mage,Stage 5,Crit axes,3721,won,8.6,0,880,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Crit axes,3872,won,8.4,0,880,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Crit axes,4023,won,8.8,0,880,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Eclipse caster,3721,won,13.5,0,1140,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Eclipse caster,3872,won,15.1,0,1140,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Eclipse caster,4023,won,14.3,0,1140,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Eclipse tank,3721,won,56.4,0,1320,3,10,0,250,1330
+periodic,Crow Mage,Stage 5,Eclipse tank,3872,won,65.1,0,1320,3,9,0,250,1410
+periodic,Crow Mage,Stage 5,Eclipse tank,4023,won,53.9,0,1320,3,8,0,250,1140
+periodic,Crow Mage,Stage 5,Red Chalice,3721,won,11.8,0,930,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Red Chalice,3872,won,10.2,0,930,3,0,0,0,0
+periodic,Crow Mage,Stage 5,Red Chalice,4023,won,12.1,0,930,3,0,0,0,0
+periodic,Gilded Magpie,Stage 1,Edge,3721,lost,60.2,250,0,0,28,0,150,2730
+periodic,Gilded Magpie,Stage 1,Edge,3872,won,45.4,0,510,0,25,0,340,2250
+periodic,Gilded Magpie,Stage 1,Edge,4023,won,53.9,0,420,0,28,0,150,2550
+periodic,Gilded Magpie,Stage 1,Ice,3721,won,113.6,0,380,0,44,0,170,4220
+periodic,Gilded Magpie,Stage 1,Ice,3872,won,87.6,0,700,0,36,0,500,3670
+periodic,Gilded Magpie,Stage 1,Ice,4023,won,100.4,0,170,0,44,0,170,4470
+periodic,Gilded Magpie,Stage 5,Crit axes,3721,won,7.3,0,880,3,2,0,270,400
+periodic,Gilded Magpie,Stage 5,Crit axes,3872,won,7.1,0,880,3,0,0,0,0
+periodic,Gilded Magpie,Stage 5,Crit axes,4023,won,7.6,0,880,3,1,0,130,130
+periodic,Gilded Magpie,Stage 5,Eclipse caster,3721,won,15,0,1120,3,4,0,220,690
+periodic,Gilded Magpie,Stage 5,Eclipse caster,3872,won,16.6,0,1140,3,5,0,270,900
+periodic,Gilded Magpie,Stage 5,Eclipse caster,4023,won,17.3,0,1060,3,8,0,270,1320
+periodic,Gilded Magpie,Stage 5,Eclipse tank,3721,won,92.4,0,1320,3,44,0,200,4600
+periodic,Gilded Magpie,Stage 5,Eclipse tank,3872,won,95.9,0,1320,2,35,0,660,3520
+periodic,Gilded Magpie,Stage 5,Eclipse tank,4023,won,151.7,0,1320,2,64,0,660,7040
+periodic,Gilded Magpie,Stage 5,Red Chalice,3721,won,16.2,0,900,1,8,0,230,1380
+periodic,Gilded Magpie,Stage 5,Red Chalice,3872,won,14.4,0,720,3,6,0,280,1030
+periodic,Gilded Magpie,Stage 5,Red Chalice,4023,won,15.3,0,930,1,8,0,280,1520
+periodic,Crow Assassin,Stage 1,Edge,3721,lost,44,360,0,0,21,0,200,2770
+periodic,Crow Assassin,Stage 1,Edge,3872,lost,42.7,1480,0,0,22,0,200,2840
+periodic,Crow Assassin,Stage 1,Edge,4023,lost,41.2,2390,0,0,21,0,200,2770
+periodic,Crow Assassin,Stage 1,Ice,3721,lost,66.3,1430,0,0,33,0,220,4740
+periodic,Crow Assassin,Stage 1,Ice,3872,lost,49.8,3150,0,0,27,0,220,4160
+periodic,Crow Assassin,Stage 1,Ice,4023,lost,61,2430,0,0,30,0,220,4410
+periodic,Crow Assassin,Stage 5,Crit axes,3721,won,21,0,730,2,9,0,360,1750
+periodic,Crow Assassin,Stage 5,Crit axes,3872,won,21,0,760,3,7,0,360,1340
+periodic,Crow Assassin,Stage 5,Crit axes,4023,won,19.2,0,880,3,4,0,360,920
+periodic,Crow Assassin,Stage 5,Eclipse caster,3721,won,29,0,920,2,12,0,360,2640
+periodic,Crow Assassin,Stage 5,Eclipse caster,3872,won,27.7,0,830,1,14,0,360,2980
+periodic,Crow Assassin,Stage 5,Eclipse caster,4023,won,28.1,0,900,1,14,0,360,2960
+periodic,Crow Assassin,Stage 5,Eclipse tank,3721,won,80.5,0,1320,3,40,0,250,5750
+periodic,Crow Assassin,Stage 5,Eclipse tank,3872,won,85.5,0,1320,3,45,0,220,6530
+periodic,Crow Assassin,Stage 5,Eclipse tank,4023,won,84.3,0,1320,3,48,0,220,6830
+periodic,Crow Assassin,Stage 5,Red Chalice,3721,won,23.6,0,710,0,8,0,370,2090
+periodic,Crow Assassin,Stage 5,Red Chalice,3872,won,22.4,0,330,0,10,0,370,2530
+periodic,Crow Assassin,Stage 5,Red Chalice,4023,won,22.4,0,530,0,10,0,370,2380
+periodic,Avian Knight,Stage 1,Edge,3721,lost,24.2,5460,0,0,17,0,270,2500
+periodic,Avian Knight,Stage 1,Edge,3872,lost,23.6,5660,0,0,16,0,270,2470
+periodic,Avian Knight,Stage 1,Edge,4023,lost,24.2,5460,0,0,17,0,270,2500
+periodic,Avian Knight,Stage 1,Ice,3721,lost,32.1,5920,0,0,20,0,300,3410
+periodic,Avian Knight,Stage 1,Ice,3872,lost,34.6,5840,0,0,22,0,300,3500
+periodic,Avian Knight,Stage 1,Ice,4023,lost,32.1,5920,0,0,20,0,300,3410
+periodic,Avian Knight,Stage 5,Crit axes,3721,won,15.5,0,880,2,7,0,380,1510
+periodic,Avian Knight,Stage 5,Crit axes,3872,won,16.8,0,880,2,7,0,240,1510
+periodic,Avian Knight,Stage 5,Crit axes,4023,won,17.9,0,660,1,11,0,460,2590
+periodic,Avian Knight,Stage 5,Eclipse caster,3721,won,26,0,100,0,17,0,480,3910
+periodic,Avian Knight,Stage 5,Eclipse caster,3872,won,25.7,0,230,0,16,0,480,3810
+periodic,Avian Knight,Stage 5,Eclipse caster,4023,won,26.6,0,1120,0,15,0,460,3000
+periodic,Avian Knight,Stage 5,Eclipse tank,3721,won,87,0,1320,3,56,0,300,9140
+periodic,Avian Knight,Stage 5,Eclipse tank,3872,won,92.8,0,1320,3,60,0,300,9590
+periodic,Avian Knight,Stage 5,Eclipse tank,4023,won,93.2,0,1320,3,56,0,300,8880
+periodic,Avian Knight,Stage 5,Red Chalice,3721,won,15.9,0,170,0,10,0,400,2310
+periodic,Avian Knight,Stage 5,Red Chalice,3872,won,16.2,0,230,0,10,0,400,2310
+periodic,Avian Knight,Stage 5,Red Chalice,4023,won,16.2,0,350,0,10,0,400,2310
+periodic,Sir Owlknight,Stage 1,Edge,3721,lost,25.8,2590,0,0,11,0,270,2510
+periodic,Sir Owlknight,Stage 1,Edge,3872,lost,23.1,2990,0,0,10,0,270,2430
+periodic,Sir Owlknight,Stage 1,Edge,4023,lost,25.8,2590,0,0,11,0,270,2510
+periodic,Sir Owlknight,Stage 1,Ice,3721,lost,21.5,5250,0,0,12,0,280,3260
+periodic,Sir Owlknight,Stage 1,Ice,3872,lost,21.5,5210,0,0,12,0,280,3250
+periodic,Sir Owlknight,Stage 1,Ice,4023,lost,21.5,5230,0,0,12,0,280,3260
+periodic,Sir Owlknight,Stage 5,Crit axes,3721,won,27.9,0,620,0,7,0,450,2730
+periodic,Sir Owlknight,Stage 5,Crit axes,3872,won,25.4,0,860,2,4,0,450,1610
+periodic,Sir Owlknight,Stage 5,Crit axes,4023,won,27.8,0,280,0,8,0,450,3180
+periodic,Sir Owlknight,Stage 5,Eclipse caster,3721,won,33.4,0,210,0,9,0,450,3860
+periodic,Sir Owlknight,Stage 5,Eclipse caster,3872,won,32.9,0,200,0,9,0,450,3860
+periodic,Sir Owlknight,Stage 5,Eclipse caster,4023,won,33,0,210,0,9,0,450,3860
+periodic,Sir Owlknight,Stage 5,Eclipse tank,3721,won,78.9,0,1320,3,32,0,310,8550
+periodic,Sir Owlknight,Stage 5,Eclipse tank,3872,won,81.5,0,1320,3,33,0,310,8630
+periodic,Sir Owlknight,Stage 5,Eclipse tank,4023,won,78.5,0,1320,3,33,0,280,8700
+periodic,Sir Owlknight,Stage 5,Red Chalice,3721,lost,23.5,2090,0,0,6,0,480,2550
+periodic,Sir Owlknight,Stage 5,Red Chalice,3872,lost,23.9,1780,0,0,7,0,480,2590
+periodic,Sir Owlknight,Stage 5,Red Chalice,4023,lost,23.5,1750,0,0,6,0,480,2510
+periodic,Red Falcon Veyra,God Gauntlet,Chick,3721,lost,53.5,100,0,0,17,0,320,2200
+periodic,Red Falcon Veyra,God Gauntlet,Chick,3872,won,61.1,0,400,0,18,0,180,1800
+periodic,Red Falcon Veyra,God Gauntlet,Chick,4023,lost,53.5,100,0,0,17,0,320,2200
+periodic,Aurelius,God Gauntlet,Chick,3721,won,30.3,0,60,0,16,0,260,2120
+periodic,Aurelius,God Gauntlet,Chick,3872,won,30.3,0,140,0,16,0,260,2060
+periodic,Aurelius,God Gauntlet,Chick,4023,won,30.3,0,60,0,16,0,260,2120
+periodic,Corvus,God Gauntlet,Chick,3721,lost,31.8,360,0,0,15,0,300,2160
+periodic,Corvus,God Gauntlet,Chick,3872,lost,32.7,130,0,0,16,0,300,2180
+periodic,Corvus,God Gauntlet,Chick,4023,lost,31.8,360,0,0,15,0,300,2160
+gauntlet,Crow Mage,Boss Gauntlet,Chick,3721,won,43.3,0,770,0,6,0,310,1430
+gauntlet,Crow Mage,Boss Gauntlet,Chick,3872,won,41.9,0,570,0,6,0,310,1630
+gauntlet,Crow Mage,Boss Gauntlet,Chick,4023,won,36.5,0,690,2,3,0,310,710
+gauntlet,Crow Mage,Boss Gauntlet,Chick,4174,lost,37.4,70,0,0,9,0,310,2190
+gauntlet,Gilded Magpie,Boss Gauntlet,Chick,3721,lost,53.9,190,0,0,18,0,200,2200
+gauntlet,Gilded Magpie,Boss Gauntlet,Chick,3872,won,44.5,0,120,0,16,0,470,2080
+gauntlet,Gilded Magpie,Boss Gauntlet,Chick,4023,won,40.7,0,780,0,12,0,170,1410
+gauntlet,Gilded Magpie,Boss Gauntlet,Chick,4174,won,55.5,0,260,0,15,0,200,1930
+gauntlet,Crow Assassin,Boss Gauntlet,Chick,3721,won,39,0,670,0,10,0,270,1530
+gauntlet,Crow Assassin,Boss Gauntlet,Chick,3872,lost,40,20,0,0,16,0,270,2200
+gauntlet,Crow Assassin,Boss Gauntlet,Chick,4023,won,32.4,0,690,0,10,0,270,1500
+gauntlet,Crow Assassin,Boss Gauntlet,Chick,4174,won,38.5,0,60,0,15,0,270,2130
+gauntlet,Avian Knight,Boss Gauntlet,Chick,3721,won,52.7,0,900,0,12,0,120,1290
+gauntlet,Avian Knight,Boss Gauntlet,Chick,3872,won,48.3,0,430,0,14,0,370,1750
+gauntlet,Avian Knight,Boss Gauntlet,Chick,4023,won,53.4,0,610,0,14,0,180,1590
+gauntlet,Avian Knight,Boss Gauntlet,Chick,4174,won,49.6,0,1000,0,11,0,120,1180
+gauntlet,Sir Owlknight,Boss Gauntlet,Chick,3721,won,44.9,0,640,0,5,0,340,1560
+gauntlet,Sir Owlknight,Boss Gauntlet,Chick,3872,won,49,0,420,0,6,0,340,1790
+gauntlet,Sir Owlknight,Boss Gauntlet,Chick,4023,won,42.3,0,640,0,5,0,340,1560
+gauntlet,Sir Owlknight,Boss Gauntlet,Chick,4174,won,43.5,0,640,0,5,0,340,1560
+long,Gilded Magpie,Stage 1,Edge,3721,lost,70.8,190,0,0,32,0,150,2910
+long,Gilded Magpie,Stage 1,Edge,3872,won,53.1,0,690,0,23,0,390,2230
+long,Gilded Magpie,Stage 1,Edge,4023,won,62.7,0,410,0,28,0,160,2570
+long,Gilded Magpie,Stage 1,Edge,4174,won,55.9,0,470,0,28,0,150,2430
+long,Gilded Magpie,Stage 1,Ice,3721,lost,111,40,0,0,45,0,170,4250
+long,Gilded Magpie,Stage 1,Ice,3872,won,87.7,0,790,0,34,0,490,3550
+long,Gilded Magpie,Stage 1,Ice,4023,won,129.2,0,450,0,50,0,170,4850
+long,Gilded Magpie,Stage 1,Ice,4174,won,81.7,0,160,0,39,0,170,3930
+long,Gilded Magpie,Stage 5,Crit axes,3721,won,13.1,0,880,3,6,0,270,990
+long,Gilded Magpie,Stage 5,Crit axes,3872,won,10.2,0,880,3,4,0,200,670
+long,Gilded Magpie,Stage 5,Crit axes,4023,won,11.1,0,720,3,4,0,180,630
+long,Gilded Magpie,Stage 5,Crit axes,4174,won,6.9,0,880,3,0,0,0,0
+long,Gilded Magpie,Stage 5,Eclipse caster,3721,won,17.4,0,1140,2,7,0,180,1030
+long,Gilded Magpie,Stage 5,Eclipse caster,3872,won,15.9,0,980,3,7,0,270,1260
+long,Gilded Magpie,Stage 5,Eclipse caster,4023,won,16.1,0,1130,3,6,0,270,1100
+long,Gilded Magpie,Stage 5,Eclipse caster,4174,won,16.1,0,1140,3,5,0,270,810
+long,Gilded Magpie,Stage 5,Eclipse tank,3721,won,98.2,0,1320,3,31,0,200,3460
+long,Gilded Magpie,Stage 5,Eclipse tank,3872,won,92.8,0,1320,2,40,0,660,4320
+long,Gilded Magpie,Stage 5,Eclipse tank,4023,won,157.7,0,1320,2,60,0,660,7100
+long,Gilded Magpie,Stage 5,Eclipse tank,4174,won,100.3,0,1320,3,38,0,200,3980
+long,Gilded Magpie,Stage 5,Red Chalice,3721,won,18.2,0,720,2,5,0,250,880
+long,Gilded Magpie,Stage 5,Red Chalice,3872,won,16.3,0,850,1,6,0,430,1290
+long,Gilded Magpie,Stage 5,Red Chalice,4023,won,16.2,0,810,3,5,0,280,940
+long,Gilded Magpie,Stage 5,Red Chalice,4174,won,14.2,0,900,2,6,0,280,1100
+long,Peregrine,Practice,Crit axes,3721,won,8.9,0,880,3,1,0,70,70
+long,Peregrine,Practice,Crit axes,3872,won,8.7,0,880,3,0,0,0,0
+long,Peregrine,Practice,Crit axes,4023,won,9.4,0,880,3,1,0,70,70
+long,Peregrine,Practice,Crit axes,4174,won,9.3,0,880,3,1,0,70,70
+long,Peregrine,Practice,Eclipse caster,3721,won,10.1,0,1140,3,4,0,170,380
+long,Peregrine,Practice,Eclipse caster,3872,won,9.7,0,1140,3,3,0,170,310
+long,Peregrine,Practice,Eclipse caster,4023,won,10,0,1140,3,3,0,170,310
+long,Peregrine,Practice,Eclipse caster,4174,won,12.6,0,1140,3,2,0,70,140
+long,Peregrine,Practice,Eclipse tank,3721,won,69,0,1320,3,54,0,210,4440
+long,Peregrine,Practice,Eclipse tank,3872,won,61.9,0,1320,3,46,0,210,3720
+long,Peregrine,Practice,Eclipse tank,4023,won,69.9,0,1320,3,55,0,210,4430
+long,Peregrine,Practice,Eclipse tank,4174,won,65.9,0,1320,3,56,0,210,4700
+long,Peregrine,Practice,Red Chalice,3721,won,9,0,830,3,3,0,180,330
+long,Peregrine,Practice,Red Chalice,3872,won,9.3,0,740,3,4,0,180,400
+long,Peregrine,Practice,Red Chalice,4023,won,9.4,0,840,3,3,0,180,330
+long,Peregrine,Practice,Red Chalice,4174,won,9.6,0,740,3,4,0,180,400
+long,Red Falcon Veyra,God Gauntlet,Chick,3721,lost,63.7,60,0,0,20,0,180,2160
+long,Red Falcon Veyra,God Gauntlet,Chick,3872,won,64,0,60,0,20,0,340,2120
+long,Red Falcon Veyra,God Gauntlet,Chick,4023,won,80.5,0,160,0,17,0,340,2020
+long,Red Falcon Veyra,God Gauntlet,Chick,4174,won,75.4,0,100,0,18,0,340,2060
+long,Aurelius,God Gauntlet,Chick,3721,won,33.5,0,60,0,16,0,260,2140
+long,Aurelius,God Gauntlet,Chick,3872,won,32.6,0,20,0,17,0,260,2180
+long,Aurelius,God Gauntlet,Chick,4023,won,30.4,0,460,0,14,0,260,1740
+long,Aurelius,God Gauntlet,Chick,4174,won,31,0,380,0,14,0,260,1800
+long,Corvus,God Gauntlet,Chick,3721,lost,34.7,130,0,0,15,0,240,2180
+long,Corvus,God Gauntlet,Chick,3872,won,35.1,0,100,0,14,0,240,2080
+long,Corvus,God Gauntlet,Chick,4023,won,35.1,0,200,0,13,0,240,1980
+long,Corvus,God Gauntlet,Chick,4174,lost,34.6,270,0,0,14,0,240,2180

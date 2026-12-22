@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),vm=require('vm')
+process.chdir(__dirname)
+const read=f=>fs.readFileSync(f,'utf8')
+const D=JSON.parse(read('catalog.json'))
+const code=['guide.js','index.js','planner.js','ui.js','app.js'].map(read).join('\n;\n')
+new vm.Script(code)
+const context={D,console}
+vm.runInNewContext(code.split('const main=')[0]+read('verify.js'),context)
+const html=read('template.html').replace('/*STYLE*/',()=>read('style.css')).replace('/*CODE*/',()=>code)
+.replace('/*CATALOG*/',()=>JSON.stringify(D).replaceAll('<','\\u003c'))
+fs.writeFileSync('../Chicken Knight Wiki.html',html)
+console.log('Built',Buffer.byteLength(html),'bytes')
